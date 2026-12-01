@@ -1,6 +1,6 @@
-# OA Datenpraxis: Data practice for shaping the open access transformation - analysis, recommendation, training & networking
+# OA Datenpraxis Materials
 
-## About
+## About the project
 
 The project OA Datenpraxis supports the development of structures for the open access transformation at research institutions in Germany. The focus is on promoting and establishing processes and procedures for sovereign data practice in shaping the open access transformation.
 
@@ -10,13 +10,13 @@ The project is a joint effort by the Berlin School of Library and Information Sc
 
 For more information on OA Datenpraxis please visit our website at: [https://oa-datenpraxis.de/](https://oa-datenpraxis.de/)
 
-## Materials
+## About the materials
 
 Part of the OA Datenpraxis project is to design, test and iteratively develop training courses with a specific focus on data practice to shape the OA transformation. The target group includes professionals in the field of OA transformation and research administration. Not all data analysis aspects can be covered rather, the aim is to introduce open and science-oriented tools and procedures and to test their application.
 
 This repository organizes (training) materials created within the OA Datenpraxis project in thematically organized folders.
 
-## Structure
+## Structure of the repository
 
 ### BID25
 
